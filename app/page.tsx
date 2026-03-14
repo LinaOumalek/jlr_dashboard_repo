@@ -1,58 +1,69 @@
-import { DeployButton } from "@/components/deploy-button";
-import { EnvVarWarning } from "@/components/env-var-warning";
-import { AuthButton } from "@/components/auth-button";
-import { Hero } from "@/components/hero";
-import { ThemeSwitcher } from "@/components/theme-switcher";
-import { ConnectSupabaseSteps } from "@/components/tutorial/connect-supabase-steps";
-import { SignUpUserSteps } from "@/components/tutorial/sign-up-user-steps";
-import { hasEnvVars } from "@/lib/utils";
-import Link from "next/link";
-import { Suspense } from "react";
+"use client";
+
+import { useState } from "react";
+import LoginForm from "@/components/LoginForm";
+
+import { EngineerDashboard } from "@/components/EngineerDashboard";
+import { ManagerDashboard } from "@/components/ManagerDashboard";
+import ExecutiveDashboard from "@/components/ExecutiveDashboard";
+
+import { DashboardHeader } from "@/components/DashboardHeader";
+
+import { PROJECTS } from "@/lib/data";
+import { UserRole } from "@/lib/types";
 
 export default function Home() {
-  return (
-    <main className="min-h-screen flex flex-col items-center">
-      <div className="flex-1 w-full flex flex-col gap-20 items-center">
-        <nav className="w-full flex justify-center border-b border-b-foreground/10 h-16">
-          <div className="w-full max-w-5xl flex justify-between items-center p-3 px-5 text-sm">
-            <div className="flex gap-5 items-center font-semibold">
-              <Link href={"/"}>Next.js Supabase Starter</Link>
-              <div className="flex items-center gap-2">
-                <DeployButton />
-              </div>
-            </div>
-            {!hasEnvVars ? (
-              <EnvVarWarning />
-            ) : (
-              <Suspense>
-                <AuthButton />
-              </Suspense>
-            )}
-          </div>
-        </nav>
-        <div className="flex-1 flex flex-col gap-20 max-w-5xl p-5">
-          <Hero />
-          <main className="flex-1 flex flex-col gap-6 px-4">
-            <h2 className="font-medium text-xl mb-4">Next steps</h2>
-            {hasEnvVars ? <SignUpUserSteps /> : <ConnectSupabaseSteps />}
-          </main>
-        </div>
+  const [userEmail, setUserEmail] = useState<string | null>(null);
+  const [role, setRole] = useState<UserRole | null>(null);
 
-        <footer className="w-full flex items-center justify-center border-t mx-auto text-center text-xs gap-8 py-16">
-          <p>
-            Powered by{" "}
-            <a
-              href="https://supabase.com/?utm_source=create-next-app&utm_medium=template&utm_term=nextjs"
-              target="_blank"
-              className="font-bold hover:underline"
-              rel="noreferrer"
-            >
-              Supabase
-            </a>
-          </p>
-          <ThemeSwitcher />
-        </footer>
+  const handleLogin = (email: string, selectedRole: string) => {
+    setUserEmail(email);
+    setRole(selectedRole as UserRole);
+  };
+
+  // Login page
+  if (!userEmail || !role) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-[#0a0b0d] px-6">
+        <div className="w-full max-w-md">
+          {/* Login Card */}
+          <div className="bg-[#111214] border border-white/5 p-10 shadow-[0_30px_80px_rgba(0,0,0,0.6)]">
+            {/* Title */}
+            <div className="mb-8 text-center">
+              <h1 className="text-white text-lg tracking-[0.35em] uppercase font-light">
+                Programme Dashboard
+              </h1>
+              <p className="text-white/40 text-xs mt-3 tracking-[0.2em] uppercase">
+                Manage Vehicle Progress
+              </p>
+            </div>
+
+            {/* Login Form */}
+            <LoginForm onSuccess={handleLogin} />
+          </div>
+        </div>
       </div>
-    </main>
-  );
+    );
+  }
+const handleLogout = () => {
+  setUserEmail(null);
+  setRole(null);
+};
+
+  // Engineer Dashboard
+  if (role === UserRole.ENGINEER) {
+    return <EngineerDashboard projects={PROJECTS} userEmail={userEmail} onLogout={handleLogout} />;
+  }
+
+  // Manager Dashboard
+  if (role === UserRole.MANAGER) {
+    return <ManagerDashboard projects={PROJECTS} userEmail={userEmail} onLogout={handleLogout} />;
+  }
+
+  // Executive Dashboard
+  if (role === UserRole.EXECUTIVE) {
+    return <ExecutiveDashboard userEmail={userEmail} onLogout={handleLogout} />;
+  }
+
+  return null;
 }
