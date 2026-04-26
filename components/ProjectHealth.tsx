@@ -1,153 +1,189 @@
+"use client";
 
-import React from 'react';
-import { ProjectHealthData, ReadinessStatus, SupplierStatus } from '../lib/types';
-import { ChevronRight, ShieldAlert, CheckCircle2, AlertTriangle, PieChart } from 'lucide-react';
+import React, { useState, useMemo } from "react";
+import { ProjectHealthData } from "../lib/types";
+import { Search, ChevronRight, ChevronDown } from "lucide-react";
 
 interface ProjectHealthProps {
   projects: ProjectHealthData[];
   onSelect: (project: ProjectHealthData) => void;
 }
 
-const CircularGraph: React.FC<{
-  total: number;
-  completed: number;
-  label: string;
-  color: string;
-}> = ({ total, completed, label, color }) => {
-  const percentage = total > 0 ? (completed / total) * 100 : 0;
-  const strokeDasharray = `${percentage} ${100 - percentage}`;
+export const ProjectHealth: React.FC<ProjectHealthProps> = ({
+  projects,
+  onSelect,
+}) => {
+  const [search, setSearch] = useState("");
+  const [statusFilter, setStatusFilter] = useState<
+    "All" | "On Track" | "At Risk" | "Delayed"
+  >("All");
+
+  // ✅ Filtering logic
+  const filteredProjects = useMemo(() => {
+    return projects.filter((p) => {
+      const matchesSearch =
+        p.name.toLowerCase().includes(search.toLowerCase()) ||
+        p.id.toLowerCase().includes(search.toLowerCase());
+
+      const matchesStatus =
+        statusFilter === "All" || p.projectStatus === statusFilter;
+
+      return matchesSearch && matchesStatus;
+    });
+  }, [projects, search, statusFilter]);
 
   return (
-    <div className="flex flex-col items-center space-y-6">
-      <div className="relative w-48 h-48">
-        <svg viewBox="0 0 36 36" className="w-full h-full transform -rotate-90">
-          <circle
-            cx="18"
-            cy="18"
-            r="15.915"
-            fill="transparent"
-            stroke="rgba(255,255,255,0.05)"
-            strokeWidth="2"
-          />
-          <circle
-            cx="18"
-            cy="18"
-            r="15.915"
-            fill="transparent"
-            stroke={color}
-            strokeWidth="2"
-            strokeDasharray={strokeDasharray}
-            strokeDashoffset="0"
-            strokeLinecap="round"
-            className="transition-all duration-1000 ease-out shadow-lg"
-          />
-        </svg>
-        <div className="absolute inset-0 flex flex-col items-center justify-center">
-          <span className="text-5xl font-extralight text-white tracking-tighter">{Math.round(percentage)}%</span>
-          <span className="text-[10px] uppercase tracking-[0.4em] text-[#c5a368] font-bold mt-1">Ready</span>
+    <div className="bg-[#111214] border border-white/5 shadow-2xl overflow-hidden">
+
+      {/* HEADER */}
+      <div className="p-8 border-b border-white/5 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+
+        {/* Title */}
+        <div>
+          <h2 className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#c5a368]">
+            Programme Lifecycle Ledger
+          </h2>
+          <p className="text-[9px] text-white/20 uppercase tracking-widest mt-1">
+            Executive View: Active Programmes
+          </p>
         </div>
-      </div>
-      <div className="text-center space-y-2">
-        <h4 className="text-xs font-bold uppercase tracking-[0.3em] text-white/80">{label}</h4>
-        <div className="flex items-center justify-center space-x-2">
-          <div className="h-px w-8 bg-white/10"></div>
-          <p className="text-[10px] text-white/30 uppercase tracking-widest">{completed} of {total} Programmes Validated</p>
-          <div className="h-px w-8 bg-white/10"></div>
-        </div>
-      </div>
-    </div>
-  );
-};
 
-export const ProjectHealth: React.FC<ProjectHealthProps> = ({ projects, onSelect }) => {
-  const total = projects.length;
-  const readyCount = projects.filter(p => p.readiness === 'Ready').length;
+        {/* Filters */}
+        <div className="flex items-center gap-4 w-full max-w-2xl">
 
-  const getRAGStatus = (readiness: ReadinessStatus, supplier: SupplierStatus) => {
-    if (readiness === 'Not Ready' || supplier === 'At Risk') return { color: 'bg-red-500', label: 'Critical' };
-    if (readiness === 'Partial' || supplier === 'Pending') return { color: 'bg-amber-500', label: 'At Risk' };
-    return { color: 'bg-green-500', label: 'On Track' };
-  };
-
-  return (
-    <div className="space-y-12">
-      {/* Centered Circle Graph Section */}
-      <div className="bg-[#111214] border border-white/5 p-16 flex justify-center items-center shadow-inner">
-        <CircularGraph
-          total={total}
-          completed={readyCount}
-          label="Overall Programme Completion"
-          color="#c5a368"
-        />
-      </div>
-
-      {/* Project Table */}
-      <div className="bg-[#111214] border border-white/5 overflow-hidden shadow-2xl">
-        <div className="p-8 border-b border-white/5 flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="flex items-center space-x-4">
-            <div className="w-10 h-10 bg-[#c5a368]/10 flex items-center justify-center text-[#c5a368]">
-              <PieChart size={20} />
-            </div>
-            <div>
-              <h2 className="text-[11px] font-bold uppercase tracking-[0.3em] text-[#c5a368]">Section A: Programme Lifecycle Ledger</h2>
-              <p className="text-[9px] text-white/20 uppercase tracking-widest mt-1">Live status of current engineering cycles</p>
-            </div>
+          {/* 🔍 Search */}
+          <div className="relative flex-1">
+            <Search
+              size={16}
+              className="absolute left-4 top-1/2 -translate-y-1/2 text-white/20"
+            />
+            <input
+              type="text"
+              placeholder="Search programmes..."
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              className="w-full bg-[#111214] border border-white/10 pl-12 pr-4 py-2.5 text-[11px] text-white placeholder:text-white/20 focus:outline-none focus:border-[#c5a368]/30"
+            />
           </div>
-          <div className="flex items-center space-x-8 text-[9px] uppercase tracking-[0.2em] text-white/30">
-            <div className="flex items-center space-x-3"><div className="w-2.5 h-2.5 rounded-full bg-green-500 shadow-[0_0_8px_rgba(34,197,94,0.4)]"></div><span>Ready</span></div>
-            <div className="flex items-center space-x-3"><div className="w-2.5 h-2.5 rounded-full bg-amber-500 shadow-[0_0_8px_rgba(245,158,11,0.4)]"></div><span>Partial</span></div>
-            <div className="flex items-center space-x-3"><div className="w-2.5 h-2.5 rounded-full bg-red-500 shadow-[0_0_8px_rgba(239,68,68,0.4)]"></div><span>Not Ready</span></div>
+
+          {/* 🎯 Status Dropdown */}
+          <div className="relative group">
+            <select
+              value={statusFilter}
+              onChange={(e) =>
+                setStatusFilter(e.target.value as any)
+              }
+              className="appearance-none bg-[#111214] border border-white/10 px-6 py-2.5 text-[10px] uppercase tracking-widest text-white/80 hover:text-white hover:border-[#c5a368]/50 focus:outline-none focus:border-[#c5a368]/30 cursor-pointer transition-all pr-10 rounded-sm"
+            >
+              <option className="bg-[#111214] text-white/80" value="All">
+                All Statuses
+              </option>
+              <option className="bg-[#111214] text-white/80" value="On Track">
+                On Track
+              </option>
+              <option className="bg-[#111214] text-white/80" value="At Risk">
+                At Risk
+              </option>
+              <option className="bg-[#111214] text-white/80" value="Delayed">
+                Delayed
+              </option>
+            </select>
+
+            <ChevronDown
+              size={14}
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-white/40 pointer-events-none"
+            />
           </div>
         </div>
-        <div className="overflow-x-auto">
-          <table className="w-full text-left">
-            <thead>
-              <tr className="border-b border-white/5 bg-white/[0.01]">
-                <th className="px-10 py-6 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold">Programme Detail</th>
-                <th className="px-10 py-6 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold">Architecture</th>
-                <th className="px-10 py-6 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold text-center">Status</th>
-                <th className="px-10 py-6 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold">Milestone</th>
-                <th className="px-10 py-6"></th>
+      </div>
+
+      {/* TABLE */}
+      <div className="overflow-x-auto">
+        <table className="w-full text-left">
+
+          <thead>
+            <tr className="border-b border-white/5 bg-white/[0.01]">
+              <th className="px-10 py-5 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold">
+                Programme / Vehicle
+              </th>
+              <th className="px-10 py-5 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold">
+                Platform
+              </th>
+              <th className="px-10 py-5 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold">
+                Status
+              </th>
+              <th className="px-10 py-5 text-[9px] uppercase tracking-[0.2em] text-white/40 font-bold">
+                Milestone
+              </th>
+              <th className="px-10 py-5"></th>
+            </tr>
+          </thead>
+
+          <tbody className="divide-y divide-white/5">
+            {filteredProjects.map((p) => (
+              <tr
+                key={p.id}
+                onClick={() => onSelect(p)}
+                className="group hover:bg-white/[0.02] transition-colors cursor-pointer"
+              >
+                <td className="px-10 py-6">
+                  <div className="flex flex-col">
+                    <span className="text-xs font-medium text-white group-hover:text-[#c5a368] transition-colors">
+                      {p.name}
+                    </span>
+                    <span className="text-[9px] text-white/20 font-mono mt-1">
+                      {p.id}
+                    </span>
+                  </div>
+                </td>
+
+                <td className="px-10 py-6">
+                  <span className="text-[10px] text-white/50 uppercase tracking-widest">
+                    {p.platform}
+                  </span>
+                </td>
+
+                <td className="px-10 py-6">
+                  <div className="flex items-center space-x-3">
+                    <div
+                      className={`w-2 h-2 rounded-full ${p.projectStatus === "On Track"
+                          ? "bg-green-500"
+                          : p.projectStatus === "At Risk"
+                            ? "bg-amber-500"
+                            : "bg-red-500"
+                        }`}
+                    />
+                    <span className="text-[10px] text-white/60 uppercase tracking-widest font-bold">
+                      {p.projectStatus}
+                    </span>
+                  </div>
+                </td>
+
+                <td className="px-10 py-6">
+                  <span className="text-[10px] text-white/40 font-mono">
+                    {p.milestoneDate}
+                  </span>
+                </td>
+
+                <td className="px-10 py-6 text-right">
+                  <ChevronRight
+                    size={16}
+                    className="text-white/10 group-hover:text-[#c5a368] transition-all transform group-hover:translate-x-1"
+                  />
+                </td>
               </tr>
-            </thead>
-            <tbody className="divide-y divide-white/5">
-              {projects.map((project) => {
-                const rag = getRAGStatus(project.readiness, project.supplierRisk);
-                return (
-                  <tr
-                    key={project.id}
-                    className="group hover:bg-white/[0.02] transition-colors cursor-pointer"
-                    onClick={() => onSelect(project)}
-                  >
-                    <td className="px-10 py-8">
-                      <div className="flex flex-col">
-                        <span className="text-sm font-light text-white tracking-wide group-hover:text-[#c5a368] transition-colors">{project.name}</span>
-                        <span className="text-[10px] text-white/20 font-mono mt-2 uppercase tracking-widest">{project.id}</span>
-                      </div>
-                    </td>
-                    <td className="px-10 py-8">
-                      <span className="text-[10px] text-white/50 tracking-[0.2em] uppercase font-medium">{project.platform}</span>
-                    </td>
-                    <td className="px-10 py-8">
-                      <div className="flex flex-col items-center">
-                        <div className={`w-3 h-3 rounded-full ${rag.color} shadow-lg mb-2`}></div>
-                        <span className="text-[8px] uppercase tracking-[0.3em] text-white/20 font-bold">{rag.label}</span>
-                      </div>
-                    </td>
-                    <td className="px-10 py-8">
-                      <span className="text-[11px] font-mono text-white/40 tracking-tighter">{project.milestoneDate}</span>
-                    </td>
-                    <td className="px-10 py-8 text-right">
-                      <button className="text-white/10 group-hover:text-[#c5a368] transition-all transform group-hover:translate-x-1 p-2">
-                        <ChevronRight size={20} />
-                      </button>
-                    </td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
-        </div>
+            ))}
+          </tbody>
+        </table>
+
+        {/* Empty State */}
+        {filteredProjects.length === 0 && (
+          <div className="p-20 text-center">
+            <p className="text-[10px] uppercase tracking-[0.3em] text-white/20">
+              No matching programmes found
+            </p>
+          </div>
+        )}
       </div>
     </div>
   );

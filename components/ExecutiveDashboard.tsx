@@ -1,65 +1,77 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { DashboardHeader } from "./DashboardHeader";
 import { CustomerGoals } from "./CustomerGoals";
 import { ProjectHealth } from "./ProjectHealth";
 import { ProjectModal } from "./ProjectModal";
-import { PROJECTS } from "../lib/data";
-import { WaitingListData } from "../lib/types";
-import { DynamicShowcase } from "./DynamicShowcase";
-import { UserRole } from "../lib/types";
+import { UserRole, ProjectHealthData } from "@/lib/types";
 import { WelcomeIntro } from './WelcomeIntro';
 
-const WAITING_LIST_DATA: WaitingListData = {
-    year: 2026,
-    totalTarget: 50000,
-    regions: [
-        { region: "North America", total: 12000, data: [1000, 1200, 1100, 1300, 1250, 1200, 1000, 1100, 1050, 1150, 1200, 1300] },
-        { region: "Europe", total: 15000, data: [1200, 1300, 1250, 1350, 1400, 1450, 1300, 1250, 1300, 1350, 1400, 1500] },
-        { region: "Asia", total: 18000, data: [1500, 1600, 1550, 1650, 1700, 1750, 1600, 1550, 1600, 1650, 1700, 1800] },
-    ],
-    weeklyStats: [
-        { week: 12, customers: 2450, totalWaitingList: 4500 },
-        { week: 11, customers: 2200, totalWaitingList: 4200 },
-    ],
-};
+// Charts
+import { WeeklyPerformanceChart } from './WeeklyPerformanceChart';
+import { ExecutiveBuildPhaseChart } from './ExecutiveBuildPhaseChart';
+import { ExecutiveForecastChart } from './ExecutiveForecastChart';
 
 interface ExecutiveDashboardProps {
-    userEmail: string;
-    onLogout: () => void;
+  userEmail: string;
+  onLogout: () => void;
 }
 
 export default function ExecutiveDashboard({ userEmail, onLogout }: ExecutiveDashboardProps) {
+
   const [selectedProject, setSelectedProject] = useState<string | null>(null);
 
+  const [projects, setProjects] = useState<ProjectHealthData[]>([]);
+  const uniqueProjects = Array.from(
+    new Map(projects.map(p => [p.id, p])).values()
+  );
+
+  useEffect(() => {
+    fetch("/api/projects")
+      .then((res) => res.json())
+      .then((data) => {
+        if (Array.isArray(data)) {
+          setProjects(data);
+        } else {
+          console.error("API returned non-array:", data);
+        }
+      })
+      .catch((err) => console.error("API error:", err));
+  }, []);
+
   return (
-    <div className="min-h-screen bg-[#0a0b0d] text-white relative overflow-hidden">
+    <div className="min-h-screen bg-[#0a0b0d] text-white relative">
+
       <DashboardHeader
         userEmail={userEmail}
         onLogout={onLogout}
         role={UserRole.EXECUTIVE}
+        projects={uniqueProjects}
       />
 
-      <main className="pt-32 px-6 max-w-7xl mx-auto space-y-20">
+      <main className="pt-32 px-6 max-w-7xl mx-auto space-y-20 pb-20">
+
         <WelcomeIntro userEmail={userEmail} userRole={UserRole.EXECUTIVE} />
 
-        {/* Customer Goals */}
-        <CustomerGoals data={WAITING_LIST_DATA} />
+        <WeeklyPerformanceChart />
+        <ExecutiveForecastChart />
+        <ExecutiveBuildPhaseChart />
 
-        {/* Project Health */}
+        <CustomerGoals />
+
         <ProjectHealth
-          projects={PROJECTS}
+          projects={uniqueProjects}
           onSelect={(project) => setSelectedProject(project.id)}
         />
-
-        {selectedProject && (
-          <ProjectModal
-            project={PROJECTS.find((p) => p.id === selectedProject) || null}
-            onClose={() => setSelectedProject(null)}
-          />
-        )}
       </main>
+
+      {selectedProject && (
+        <ProjectModal
+          project={projects.find((p) => p.id === selectedProject) || null}
+          onClose={() => setSelectedProject(null)}
+        />
+      )}
     </div>
   );
 }

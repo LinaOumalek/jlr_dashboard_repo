@@ -1,5 +1,5 @@
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import LoginForm from './LoginForm';
 import { DashboardHeader } from './DashboardHeader';
@@ -10,7 +10,6 @@ import { ManagerDashboard } from './ManagerDashboard';
 import { EngineerDashboard } from './EngineerDashboard';
 import { BACKGROUND_IMAGE } from '@/lib/constants';
 import { UserRole, ProjectHealthData } from '@/lib/types';
-import { PROJECTS, WAITING_LISTS } from '@/lib/data';
 
 import { DynamicShowcase } from './DynamicShowcase';
 
@@ -19,6 +18,7 @@ const App: React.FC = () => {
   const [userRole, setUserRole] = useState<UserRole | null>(null);
   const [userEmail, setUserEmail] = useState('');
   const [selectedProject, setSelectedProject] = useState<ProjectHealthData | null>(null);
+  const [projects, setProjects] = useState<ProjectHealthData[]>([]);
 
   const handleLoginSuccess = (email: string, role: UserRole) => {
     setUserEmail(email);
@@ -32,6 +32,22 @@ const App: React.FC = () => {
     setUserEmail('');
     setSelectedProject(null);
   };
+
+  // Fetch projects from Next.js API
+  useEffect(() => {
+    if (isLoggedIn) {
+      fetch('/api/projects')
+        .then((res) => res.json())
+        .then((data) => {
+          if (Array.isArray(data)) {
+            setProjects(data);
+          } else {
+            console.error('API returned non-array:', data);
+          }
+        })
+        .catch((err) => console.error('Failed to fetch projects:', err));
+    }
+  }, [isLoggedIn]);
 
   // Render Login View if not authenticated
   if (!isLoggedIn) {
@@ -178,7 +194,7 @@ const App: React.FC = () => {
           {userRole === UserRole.EXECUTIVE ? (
             <>
               <section id="customer-goals">
-                <CustomerGoals data={WAITING_LISTS[0]} />
+                <CustomerGoals />
               </section>
               <section id="project-health" className="space-y-8">
                 <div className="flex items-center space-x-4">
@@ -186,14 +202,14 @@ const App: React.FC = () => {
                   <div className="h-2 w-2 bg-[#c5a368] rotate-45"></div>
                   <div className="h-px flex-1 bg-gradient-to-l from-transparent to-white/10"></div>
                 </div>
-                <ProjectHealth projects={PROJECTS} onSelect={setSelectedProject} />
+                <ProjectHealth projects={projects} onSelect={setSelectedProject} />
               </section>
               <ProjectModal project={selectedProject} onClose={() => setSelectedProject(null)} />
             </>
           ) : userRole === UserRole.MANAGER ? (
-            <ManagerDashboard projects={PROJECTS} userEmail={userEmail} onLogout={handleLogout} />
+            <ManagerDashboard projects={projects} userEmail={userEmail} onLogout={handleLogout} />
           ) : userRole === UserRole.ENGINEER ? (
-            <EngineerDashboard projects={PROJECTS} userEmail={userEmail} onLogout={handleLogout} />
+            <EngineerDashboard projects={projects} userEmail={userEmail} onLogout={handleLogout} />
           ) : (
             <div className="py-32 text-center space-y-6">
               <h2 className="text-2xl font-light tracking-widest uppercase">System Maintenance</h2>

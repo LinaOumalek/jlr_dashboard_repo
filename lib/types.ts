@@ -2,7 +2,8 @@
 export enum UserRole {
   EXECUTIVE = 'EXECUTIVE',
   MANAGER = 'MANAGER',
-  ENGINEER = 'ENGINEER'
+  ENGINEER = 'ENGINEER',
+  ADMIN = 'ADMIN'
 }
 
 export interface LoginFormData {
@@ -69,7 +70,11 @@ export interface ProjectHealthData {
   supplierRisk: SupplierStatus;
   projectStatus: ProjectStatus;
   milestoneDate: string;
-  concerns: string[]; // for exec brief
+  concerns: {
+  concern: string;
+  comment: string;
+  score: number;
+}[]; // for exec brief
   detailedConcerns: ProjectConcern[]; // for manager brief
   timeline: TimelineMilestone[];
   featureAssessments: FeatureAssessment[];

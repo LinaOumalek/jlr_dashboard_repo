@@ -185,9 +185,7 @@ export const ManagerProjectDetail: React.FC<ManagerProjectDetailProps> = ({ proj
           <button className="px-8 py-3 border border-white/10 text-[9px] uppercase tracking-[0.3em] text-white/60 hover:text-white hover:bg-white/5 transition-all">
             Print Status Report
           </button>
-          <button className="px-8 py-3 bg-[#c5a368] text-black text-[9px] font-bold uppercase tracking-[0.3em] hover:bg-[#d4b985] transition-all">
-            Raise Flag to Executive
-          </button>
+          
         </div>
       </div>
 

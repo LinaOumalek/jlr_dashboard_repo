@@ -1,25 +1,83 @@
 "use client";
-
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import LoginForm from "@/components/LoginForm";
-
+import { DashboardHeader } from "@/components/DashboardHeader";
+import { WelcomeIntro } from "@/components/WelcomeIntro";
 import { EngineerDashboard } from "@/components/EngineerDashboard";
 import { ManagerDashboard } from "@/components/ManagerDashboard";
 import ExecutiveDashboard from "@/components/ExecutiveDashboard";
-
-import { DashboardHeader } from "@/components/DashboardHeader";
-
-import { PROJECTS } from "@/lib/data";
-import { UserRole } from "@/lib/types";
+import AdminPanel from "@/components/AdminPanel";
+import { UserRole, ProjectHealthData } from "@/lib/types";
 
 export default function Home() {
   const [userEmail, setUserEmail] = useState<string | null>(null);
+  const [userName, setUserName] = useState<string>('');
   const [role, setRole] = useState<UserRole | null>(null);
+  const [allowedProgrammes, setAllowedProgrammes] = useState<string[]>([]);
+  const [projects, setProjects] = useState<ProjectHealthData[]>([]);
+  const [ready, setReady] = useState(false);
 
-  const handleLogin = (email: string, selectedRole: string) => {
+  // Restore session on mount
+  useEffect(() => {
+    try {
+      const saved = sessionStorage.getItem('jlr-session');
+      if (saved) {
+        const session = JSON.parse(saved);
+        setUserEmail(session.email);
+        setUserName(session.name);
+        setRole(session.role as UserRole);
+        setAllowedProgrammes(session.programmes || []);
+      }
+    } catch {}
+    setReady(true);
+  }, []);
+
+  const handleLogin = (email: string, userRole: string, name: string, programmes: string[]) => {
     setUserEmail(email);
-    setRole(selectedRole as UserRole);
+    setUserName(name);
+    setRole(userRole as UserRole);
+    setAllowedProgrammes(programmes);
+    sessionStorage.setItem('jlr-session', JSON.stringify({ email, name, role: userRole, programmes }));
   };
+
+  const handleLogout = () => {
+    setUserEmail(null);
+    setUserName('');
+    setRole(null);
+    setAllowedProgrammes([]);
+    setProjects([]);
+    sessionStorage.removeItem('jlr-session');
+  };
+
+  // Fetch projects from API when logged in
+  useEffect(() => {
+    if (userEmail && role) {
+      fetch('/api/projects')
+        .then((res) => res.json())
+        .then((data) => {
+          if (Array.isArray(data)) {
+            setProjects(data);
+          } else {
+            console.error('API returned non-array:', data);
+          }
+        })
+        .catch((err) => console.error('Failed to fetch projects:', err));
+    }
+  }, [userEmail, role]);
+
+  // Filter projects for managers based on their programme assignments
+  const filteredProjects = role === UserRole.MANAGER && allowedProgrammes.length > 0
+    ? projects.filter(p => allowedProgrammes.includes(p.id))
+    : projects;
+
+  // Wait for session restore before rendering
+  if (!ready) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-[#0a0b0d]">
+        <div className="text-[10px] uppercase tracking-widest text-white/30 animate-pulse">Loading...</div>
+      </div>
+    );
+  }
 
   // Login page
   if (!userEmail || !role) {
@@ -34,10 +92,9 @@ export default function Home() {
                 Programme Dashboard
               </h1>
               <p className="text-white/40 text-xs mt-3 tracking-[0.2em] uppercase">
-                Manage Vehicle Progress
+                Secure Corporate Access
               </p>
             </div>
-
             {/* Login Form */}
             <LoginForm onSuccess={handleLogin} />
           </div>
@@ -45,22 +102,37 @@ export default function Home() {
       </div>
     );
   }
-const handleLogout = () => {
-  setUserEmail(null);
-  setRole(null);
-};
 
   // Engineer Dashboard
   if (role === UserRole.ENGINEER) {
-    return <EngineerDashboard projects={PROJECTS} userEmail={userEmail} onLogout={handleLogout} />;
+    return (
+      <div className="min-h-screen bg-[#0a0b0d] pt-24">
+        <DashboardHeader userEmail={userEmail} onLogout={handleLogout} role={UserRole.ENGINEER} projects={filteredProjects} />
+        <div className="px-6 md:px-12 max-w-[1600px] mx-auto space-y-12 pb-20">
+          <EngineerDashboard projects={filteredProjects} userEmail={userEmail} userName={userName} />
+        </div>
+      </div>
+    );
   }
 
-  // Manager Dashboard
+  // Manager Dashboard — only sees their assigned programmes
   if (role === UserRole.MANAGER) {
-    return <ManagerDashboard projects={PROJECTS} userEmail={userEmail} onLogout={handleLogout} />;
+    return (
+      <div className="min-h-screen bg-[#0a0b0d] pt-24">
+        <DashboardHeader userEmail={userEmail} onLogout={handleLogout} role={UserRole.MANAGER} projects={filteredProjects} />
+        <div className="px-6 md:px-12 max-w-[1600px] mx-auto space-y-12 pb-20">
+          <ManagerDashboard projects={filteredProjects} userEmail={userEmail} />
+        </div>
+      </div>
+    );
   }
 
-  // Executive Dashboard
+  // Admin Panel
+  if (role === UserRole.ADMIN) {
+    return <AdminPanel userEmail={userEmail} onLogout={handleLogout} />;
+  }
+
+  // Executive Dashboard — sees everything
   if (role === UserRole.EXECUTIVE) {
     return <ExecutiveDashboard userEmail={userEmail} onLogout={handleLogout} />;
   }

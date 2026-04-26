@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { ProjectHealthData } from '../lib/types';
+import { ProjectHealthData } from '@/lib/types';
 import { X, ExternalLink, ShieldCheck, User, Calendar, AlertCircle, History, Mail, Phone, Briefcase } from 'lucide-react';
 
 interface ProjectModalProps {
@@ -8,10 +8,10 @@ interface ProjectModalProps {
   onClose: () => void;
 }
 
-const TimelineBar: React.FC<{
-  label: string;
-  status: string;
-  stages: string[];
+const TimelineBar: React.FC<{ 
+  label: string; 
+  status: string; 
+  stages: string[]; 
   currentStageIdx: number;
   color: string;
 }> = ({ label, status, stages, currentStageIdx, color }) => {
@@ -24,12 +24,14 @@ const TimelineBar: React.FC<{
       <div className="flex items-center space-x-1">
         {stages.map((stage, idx) => (
           <div key={stage} className="flex-1 space-y-2">
-            <div
-              className={`h-1.5 transition-all duration-700 ${idx <= currentStageIdx ? color : 'bg-white/5'
-                } ${idx === 0 ? 'rounded-l-sm' : ''} ${idx === stages.length - 1 ? 'rounded-r-sm' : ''}`}
+            <div 
+              className={`h-1.5 transition-all duration-700 ${
+                idx <= currentStageIdx ? color : 'bg-white/5'
+              } ${idx === 0 ? 'rounded-l-sm' : ''} ${idx === stages.length - 1 ? 'rounded-r-sm' : ''}`}
             ></div>
-            <span className={`text-[7px] uppercase tracking-tighter block text-center ${idx === currentStageIdx ? 'text-white' : 'text-white/20'
-              }`}>
+            <span className={`text-[7px] uppercase tracking-tighter block text-center ${
+              idx === currentStageIdx ? 'text-white' : 'text-white/20'
+            }`}>
               {stage}
             </span>
           </div>
@@ -39,17 +41,51 @@ const TimelineBar: React.FC<{
   );
 };
 
+// Compute feature readiness stage from real domain assessments
+function computeFeatureStageIdx(project: ProjectHealthData): number {
+  const assessments = project.featureAssessments || [];
+  if (!assessments.length) return 0;
+
+  const statuses = assessments.map(a => a.currentStatus);
+  const readyCount = statuses.filter(s => s === 'Ready').length;
+  const ratio = readyCount / statuses.length;
+
+  // 0=Concept, 1=Prototype, 2=Alpha, 3=Beta, 4=Production
+  if (ratio >= 0.9) return 4;   // Almost all ready → Production
+  if (ratio >= 0.7) return 3;   // Most ready → Beta
+  if (ratio >= 0.4) return 2;   // Some ready → Alpha
+  if (ratio > 0) return 1;      // A few ready → Prototype
+  return 0;                      // None ready → Concept
+}
+
+// Compute supplier readiness stage from real supplier details
+function computeSupplierStageIdx(project: ProjectHealthData): number {
+  const suppliers = project.supplierDetails || [];
+  if (!suppliers.length) return 0;
+
+  const statuses = suppliers.map(s => s.pswStatus);
+  const approvedCount = statuses.filter(s => s === 'Approved').length;
+  const ratio = approvedCount / statuses.length;
+
+  // 0=Sourcing, 1=RFQ, 2=Audit, 3=Approved, 4=SOP
+  if (ratio >= 0.9) return 4;   // Almost all approved → SOP
+  if (ratio >= 0.7) return 3;   // Most approved → Approved
+  if (ratio >= 0.4) return 2;   // Some approved → Audit
+  if (ratio > 0) return 1;      // A few approved → RFQ
+  return 0;                      // None approved → Sourcing
+}
+
 export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) => {
   if (!project) return null;
 
-  // Mock stage indices based on status
-  const getStageIdx = (status: string) => status === 'Ready' ? 4 : status === 'Partial' ? 2 : 1;
+  const featureStageIdx = computeFeatureStageIdx(project);
+  const supplierStageIdx = computeSupplierStageIdx(project);
 
   return (
     <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
       <div className="absolute inset-0 bg-black/95 backdrop-blur-xl" onClick={onClose}></div>
-
-      <div className="relative w-full max-w-5xl bg-[#0d0e10] border border-white/10 shadow-[0_50px_100px_-30px_rgba(0,0,0,1)] animate-modalEntry overflow-hidden">
+      
+      <div className="relative w-full max-w-5xl h-[90vh] bg-[#0d0e10] border border-white/10 shadow-[0_50px_100px_-30px_rgba(0,0,0,1)] animate-modalEntry flex flex-col overflow-hidden">
         {/* Accent Bar */}
         <div className="h-1 bg-gradient-to-r from-transparent via-[#c5a368] to-transparent opacity-50"></div>
 
@@ -78,7 +114,8 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
         </div>
 
         {/* Content */}
-        <div className="p-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
+        <div className="flex-1 overflow-y-auto p-10">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           {/* Left Column: Timelines & Concerns */}
           <div className="space-y-12">
             <div className="space-y-8">
@@ -87,19 +124,19 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                 <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-white/90">Executive Timeline Overview</h3>
               </div>
 
-              <TimelineBar
-                label="Feature Readiness"
-                status={project.readiness}
+              <TimelineBar 
+                label="Feature Readiness" 
+                status={project.readiness} 
                 stages={['Concept', 'Prototype', 'Alpha', 'Beta', 'Production']}
-                currentStageIdx={getStageIdx(project.readiness)}
+                currentStageIdx={featureStageIdx}
                 color="bg-[#c5a368]"
               />
 
-              <TimelineBar
-                label="Supplier Readiness"
-                status={project.supplierRisk}
+              <TimelineBar 
+                label="Supplier Readiness" 
+                status={project.supplierRisk} 
                 stages={['Sourcing', 'RFQ', 'Audit', 'Approved', 'SOP']}
-                currentStageIdx={project.supplierRisk === 'Approved' ? 3 : 2}
+                currentStageIdx={supplierStageIdx}
                 color="bg-green-500"
               />
             </div>
@@ -113,7 +150,9 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
                 {project.concerns.map((concern, idx) => (
                   <div key={idx} className="flex items-start space-x-4 p-4 bg-red-500/5 border border-red-500/10">
                     <span className="text-[10px] text-red-400 font-bold">0{idx + 1}</span>
-                    <p className="text-[11px] text-white/60 leading-relaxed italic">"{concern}"</p>
+                    <p className="text-[11px] text-white/60 leading-relaxed italic">
+                      "{typeof concern === 'string' ? concern : concern.concern}"
+                    </p>
                   </div>
                 ))}
               </div>
@@ -128,11 +167,11 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
               </div>
               <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-white/90">Programme Leadership</h3>
             </div>
-
+            
             <div className="p-8 bg-white/[0.02] border border-white/5 space-y-8">
               <div className="flex items-center space-x-6">
                 <div className="w-20 h-20 bg-[#c5a368]/20 border border-[#c5a368]/30 flex items-center justify-center">
-                  <User size={40} className="text-[#c5a368]" />
+                   <User size={40} className="text-[#c5a368]" />
                 </div>
                 <div className="space-y-1">
                   <span className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#c5a368]">Project Owner</span>
@@ -164,8 +203,9 @@ export const ProjectModal: React.FC<ProjectModalProps> = ({ project, onClose }) 
             </div>
           </div>
         </div>
+        </div>
       </div>
-
+      
       <style>{`
         @keyframes modalEntry {
           from { opacity: 0; transform: scale(0.98) translateY(30px); }

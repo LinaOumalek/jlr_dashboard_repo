@@ -1,0 +1,341 @@
+Programme_Name,Vehicle_Code,Platform_Name,Domain,Milestone_Baseline_Status,Milestone_Status,Assessment_Date,Target_Milestone_Date,Readiness_Summary
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Infotainment,Partial,In Progress,12/03/26,30/04/26,Core functions validated; integration ongoing
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Powertrain,Ready,Achieved,05/02/26,05/02/26,All ML3 requirements satisfied
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Body,Not Ready,Not Achieved,18/03/26,15/05/26,Structural validation still pending
+PRG_ORION,TX59,PLATFORM_AXIS,Electrical,Partial,In Progress,14/03/26,28/04/26,Minor gaps identified during review
+PRG_ORION,CB26,PLATFORM_AXIS,Infotainment,Ready,Achieved,20/01/26,20/01/26,Performance within expected limits
+PRG_ORION,WD91,PLATFORM_AXIS,ADAS,Not Ready,Not Achieved,22/03/26,10/06/26,Early development phase ongoing
+PRG_PHOENIX,JK34,PLATFORM_VEGA,HVAC,Partial,In Progress,10/03/26,25/04/26,Environmental testing partially complete
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Steering,Ready,Achieved,15/02/26,15/02/26,Steering functions validated
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical,Partial,In Progress,19/03/26,05/05/26,Stability improvements underway
+PRG_TITAN,VC41,PLATFORM_DELTA,Chassis,Not Ready,Not Achieved,25/03/26,20/06/26,Concept validation not complete
+PRG_TITAN,AN09,PLATFORM_DELTA,Lighting,Ready,Achieved,14/02/26,14/02/26,Alignment targets achieved
+PRG_TITAN,HF72,PLATFORM_DELTA,Suspension,Partial,In Progress,17/03/26,02/05/26,Performance tuning ongoing
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior,Partial,In Progress,11/03/26,30/04/26,Comfort testing partially completed
+PRG_AURORA,YD36,PLATFORM_PULSE,Manufacturing Systems,Not Ready,Not Achieved,26/03/26,18/06/26,Tooling readiness under review
+PRG_AURORA,TL84,PLATFORM_PULSE,Software Controls,Partial,In Progress,21/03/26,10/05/26,Response optimisation in progress
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Cooling,Ready,Achieved,08/02/26,08/02/26,Thermal targets consistently met
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Sensors,Partial,In Progress,16/03/26,01/05/26,Signal reliability improving
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Battery Systems,Not Ready,Not Achieved,27/03/26,12/06/26,Durability validation pending
+PRG_ECHO,DL71,PLATFORM_SIERRA,Fasteners,Partial,In Progress,13/03/26,29/04/26,Torque consistency improving
+PRG_ECHO,FV28,PLATFORM_SIERRA,Exterior Trim,Ready,Achieved,05/02/26,05/02/26,Surface finish meets criteria
+PRG_ECHO,GC93,PLATFORM_SIERRA,Control Software,Not Ready,Not Achieved,23/03/26,15/06/26,Edge cases still unresolved
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,Partial,In Progress,12/03/26,27/04/26,Ergonomic review nearing completion
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Interior Lighting,Ready,Achieved,18/02/26,18/02/26,Illumination targets achieved
+PRG_LYNX,RE89,PLATFORM_SAHARA,Drivetrain,Not Ready,Not Achieved,29/03/26,20/06/26,Simulation phase ongoing
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Systems,Partial,In Progress,15/03/26,05/05/26,Flicker mitigation planned
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,Ready,Achieved,22/02/26,22/02/26,Noise limits achieved
+PRG_ZEN,YW04,PLATFORM_POLAR,Production Tooling,Not Ready,Not Achieved,31/03/26,25/06/26,Tooling maturity low
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,Partial,In Progress,14/03/26,02/05/26,Fit checks ongoing
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,Ready,Achieved,01/02/26,01/02/26,Update process validated
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,Not Ready,Not Achieved,28/03/26,18/06/26,Compliance testing pending
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Infotainment,On Track,At Risk,15/01/25,15/02/25,Performance optimisation activities ongoing
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Braking,On Track,Achieved,15/01/25,15/01/25,Braking feature meets ML3 baseline
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Electrical Safety,At Risk,Delayed,15/01/25,31/01/25,Additional compliance evidence required
+PRG_ORION,TX59,PLATFORM_AXIS,Steering,On Track,Achieved,20/01/25,20/01/25,Steering control logic validated
+PRG_ORION,CB26,PLATFORM_AXIS,HVAC,At Risk,At Risk,20/01/25,10/02/25,Thermal calibration refinement ongoing
+PRG_ORION,WD91,PLATFORM_AXIS,Infotainment,On Track,Achieved,20/01/25,20/01/25,Infotainment feature readiness confirmed
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,25/01/25,15/02/25,Cell balancing validation extended
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Software Controls,At Risk,At Risk,25/01/25,15/02/25,Control logic robustness under review
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical Safety,On Track,Achieved,25/01/25,25/01/25,Safety requirements fully met
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,30/01/25,20/02/25,Ride comfort tuning in progress
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,30/01/25,28/02/25,Thermal margin validation pending
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,30/01/25,30/01/25,Cooling performance acceptable
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Lighting,On Track,Achieved,05/02/25,05/02/25,Lighting behaviour stable
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,05/02/25,25/02/25,Mechanical endurance testing ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,05/02/25,05/02/25,Climate control feature validated
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,10/02/25,01/03/25,Signal noise reduction activities ongoing
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,10/02/25,15/03/25,Extended ageing tests in progress
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,10/02/25,10/02/25,Software stability confirmed
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,15/02/25,15/02/25,Panel fit meets quality standards
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,15/02/25,05/03/25,Water ingress validation ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Trim,On Track,Achieved,15/02/25,15/02/25,Interior trim readiness confirmed
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,20/02/25,10/03/25,Cushion durability testing underway
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,20/02/25,20/02/25,Infotainment ML3 readiness achieved
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,20/02/25,20/02/25,Lighting functions validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,25/02/25,15/03/25,Display response optimisation ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,25/02/25,31/03/25,Noise reduction validation required
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,25/02/25,25/02/25,Sensor accuracy confirmed
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,28/02/25,28/02/25,Charging readiness achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,28/02/25,15/03/25,Update robustness testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,28/02/25,28/02/25,Electrical safety requirements met
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Software Controls,On Track,At Risk,05/03/25,25/03/25,Logic sequencing validation ongoing
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Infotainment,On Track,Achieved,05/03/25,05/03/25,System performance meets ML3
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Steering,At Risk,At Risk,05/03/25,31/03/25,Assist calibration refinement required
+PRG_ORION,TX59,PLATFORM_AXIS,Braking,On Track,Achieved,08/03/25,08/03/25,Braking response validated
+PRG_ORION,CB26,PLATFORM_AXIS,Electrical Safety,At Risk,Delayed,08/03/25,31/03/25,Compliance evidence still pending
+PRG_ORION,WD91,PLATFORM_AXIS,HVAC,At Risk,At Risk,08/03/25,05/04/25,Temperature balance tuning ongoing
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,12/03/25,15/04/25,Extended cell validation required
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Software Controls,On Track,Achieved,12/03/25,12/03/25,Control logic meets ML3
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical,At Risk,At Risk,12/03/25,10/04/25,Robustness testing in progress
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,15/03/25,15/04/25,Ride quality optimisation ongoing
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,15/03/25,30/04/25,Thermal mitigation actions defined
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,15/03/25,15/03/25,Cooling performance validated
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,18/03/25,18/03/25,Interior quality meets baseline
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,18/03/25,10/04/25,Durability testing ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,18/03/25,18/03/25,Climate performance confirmed
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,22/03/25,15/04/25,Signal stability improvements underway
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,22/03/25,30/04/25,Life testing extended
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,22/03/25,22/03/25,Software maturity confirmed
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,25/03/25,25/03/25,Panel alignment within tolerance
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,25/03/25,15/04/25,Sealing robustness under validation
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,25/03/25,25/03/25,Lighting behaviour stable
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,28/03/25,20/04/25,Cushion endurance testing ongoing
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,28/03/25,28/03/25,Infotainment ML3 achieved
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,28/03/25,28/03/25,Lighting functionality validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,01/04/25,20/04/25,Display response tuning ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,01/04/25,30/04/25,Noise reduction actions required
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,01/04/25,01/04/25,Sensor accuracy validated
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,05/04/25,05/04/25,Charging feature ML3 achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,05/04/25,25/04/25,Update stability testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,05/04/25,05/04/25,Electrical safety fully validated
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Electrical,At Risk,At Risk,10/04/25,30/04/25,Electrical robustness verification ongoing
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Infotainment,On Track,Achieved,10/04/25,10/04/25,Infotainment feature stable at ML3
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Braking,At Risk,At Risk,10/04/25,05/05/25,Brake response tuning underway
+PRG_ORION,TX59,PLATFORM_AXIS,Steering,On Track,Achieved,14/04/25,14/04/25,Steering behaviour validated
+PRG_ORION,CB26,PLATFORM_AXIS,Software Controls,At Risk,Delayed,14/04/25,10/05/25,Logic sequencing rework required
+PRG_ORION,WD91,PLATFORM_AXIS,HVAC,At Risk,At Risk,14/04/25,15/05/25,Thermal stability testing ongoing
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,18/04/25,20/05/25,Extended validation of cell performance
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Control Software,On Track,Achieved,18/04/25,18/04/25,Control software meets ML3 criteria
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical Safety,At Risk,At Risk,18/04/25,15/05/25,Additional compliance checks pending
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,22/04/25,20/05/25,Ride and handling tuning ongoing
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,22/04/25,30/05/25,Thermal mitigation actions in progress
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,22/04/25,22/04/25,Cooling system validated at ML3
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,25/04/25,25/04/25,Interior trim quality confirmed
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,25/04/25,15/05/25,Latch durability testing continuing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,25/04/25,25/04/25,Climate system performance validated
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,28/04/25,20/05/25,Sensor noise reduction under review
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,28/04/25,05/06/25,Extended ageing tests ongoing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,28/04/25,28/04/25,Control software ML3 achieved
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,30/04/25,30/04/25,Panel fitment within tolerance
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,30/04/25,20/05/25,Seal performance validation ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,30/04/25,30/04/25,Interior lighting stable
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,02/05/25,25/05/25,Seat foam endurance testing in progress
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,02/05/25,02/05/25,Infotainment readiness confirmed
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,02/05/25,02/05/25,Lighting system validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,06/05/25,25/05/25,Display latency improvements ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,06/05/25,05/06/25,Noise reduction actions pending
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,06/05/25,06/05/25,Sensor accuracy verified
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,10/05/25,10/05/25,Charging interface ML3 achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,10/05/25,30/05/25,Update robustness testing continuing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,10/05/25,10/05/25,Electrical safety confirmed
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Software Controls,At Risk,At Risk,15/05/25,05/06/25,Control sequence robustness testing ongoing
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Electrical Safety,At Risk,Delayed,15/05/25,15/06/25,Additional safety evidence required
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Infotainment,On Track,Achieved,15/05/25,15/05/25,Infotainment performance validated
+PRG_ORION,TX59,PLATFORM_AXIS,Steering,On Track,Achieved,18/05/25,18/05/25,Steering control behaviour confirmed
+PRG_ORION,CB26,PLATFORM_AXIS,Braking,At Risk,At Risk,18/05/25,10/06/25,Brake response optimisation ongoing
+PRG_ORION,WD91,PLATFORM_AXIS,HVAC,At Risk,At Risk,18/05/25,15/06/25,Thermal balance tuning in progress
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,22/05/25,25/06/25,Extended battery validation required
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Control Software,On Track,Achieved,22/05/25,22/05/25,Control software meets ML3 criteria
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical Safety,At Risk,At Risk,22/05/25,15/06/25,Compliance checks still in progress
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,26/05/25,20/06/25,Ride handling refinement ongoing
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,26/05/25,30/06/25,Thermal mitigation actions progressing
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,26/05/25,26/05/25,Cooling performance validated
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,30/05/25,30/05/25,Interior trim quality acceptable
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,30/05/25,20/06/25,Latch durability validation ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,30/05/25,30/05/25,Climate system performance confirmed
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,02/06/25,25/06/25,Sensor signal stability under review
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,02/06/25,10/07/25,Extended ageing tests continuing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,02/06/25,02/06/25,Control software ML3 achieved
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,05/06/25,05/06/25,Panel alignment meets requirements
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,05/06/25,25/06/25,Sealing robustness validation ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,05/06/25,05/06/25,Interior lighting performance stable
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,08/06/25,30/06/25,Seat endurance testing ongoing
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,08/06/25,08/06/25,Infotainment ML3 readiness confirmed
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,08/06/25,08/06/25,Lighting system validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,12/06/25,30/06/25,Display latency optimisation ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,12/06/25,10/07/25,Noise reduction actions pending
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,12/06/25,12/06/25,Sensor accuracy validated
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,15/06/25,15/06/25,Charging interface ML3 achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,15/06/25,05/07/25,Update stability testing continuing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,15/06/25,15/06/25,Electrical safety requirements met
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Infotainment,On Track,Achieved,20/06/25,20/06/25,Infotainment performance validated
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Electrical Safety,At Risk,At Risk,20/06/25,10/07/25,Safety evidence consolidation ongoing
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Braking,At Risk,At Risk,20/06/25,15/07/25,Brake response optimisation underway
+PRG_ORION,TX59,PLATFORM_AXIS,Steering,On Track,Achieved,23/06/25,23/06/25,Steering control logic validated
+PRG_ORION,CB26,PLATFORM_AXIS,HVAC,At Risk,At Risk,23/06/25,20/07/25,Thermal balance tuning ongoing
+PRG_ORION,WD91,PLATFORM_AXIS,Software Controls,At Risk,Delayed,23/06/25,30/07/25,Control sequencing rework required
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,27/06/25,05/08/25,Extended battery validation required
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Control Software,On Track,Achieved,27/06/25,27/06/25,Control software meets ML3 criteria
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical Safety,At Risk,At Risk,27/06/25,25/07/25,Compliance verification in progress
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,30/06/25,25/07/25,Ride and handling refinement ongoing
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,30/06/25,10/08/25,Thermal mitigation actions pending
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,30/06/25,30/06/25,Cooling performance validated
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,03/07/25,03/07/25,Interior trim quality confirmed
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,03/07/25,25/07/25,Latch durability testing ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,03/07/25,03/07/25,Climate control performance validated
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,07/07/25,30/07/25,Sensor signal stability under review
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,07/07/25,15/08/25,Extended ageing tests ongoing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,07/07/25,07/07/25,Control software ML3 achieved
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,10/07/25,10/07/25,Panel alignment meets requirements
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,10/07/25,30/07/25,Sealing robustness validation ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,10/07/25,10/07/25,Interior lighting stable
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,14/07/25,05/08/25,Seat endurance testing ongoing
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,14/07/25,14/07/25,Infotainment readiness confirmed
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,14/07/25,14/07/25,Lighting system validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,18/07/25,05/08/25,Display latency optimisation ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,18/07/25,15/08/25,Noise reduction actions pending
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,18/07/25,18/07/25,Sensor accuracy validated
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,22/07/25,22/07/25,Charging interface ML3 achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,22/07/25,10/08/25,Update stability testing continuing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,22/07/25,22/07/25,Electrical safety requirements met
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Steering,On Track,Achieved,25/07/25,25/07/25,Steering calibration validated
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Software Controls,At Risk,At Risk,25/07/25,15/08/25,Control logic stability under review
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Electrical,At Risk,Delayed,25/07/25,20/08/25,Electrical robustness verification ongoing
+PRG_ORION,TX59,PLATFORM_AXIS,Braking,On Track,Achieved,28/07/25,28/07/25,Braking performance meets ML3
+PRG_ORION,CB26,PLATFORM_AXIS,HVAC,At Risk,At Risk,28/07/25,20/08/25,Thermal tuning activities ongoing
+PRG_ORION,WD91,PLATFORM_AXIS,Electrical Safety,At Risk,Delayed,28/07/25,30/08/25,Additional compliance evidence required
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,01/08/25,10/09/25,Extended battery validation in progress
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Infotainment,On Track,Achieved,01/08/25,01/08/25,Infotainment feature validated
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Control Software,At Risk,At Risk,01/08/25,25/08/25,Control logic robustness testing
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,05/08/25,25/08/25,Ride handling optimisation ongoing
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,05/08/25,05/09/25,Thermal mitigation actions pending
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,05/08/25,05/08/25,Cooling performance stable
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,08/08/25,08/08/25,Interior trim quality confirmed
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,08/08/25,30/08/25,Latch endurance testing ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,08/08/25,08/08/25,Climate performance validated
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,12/08/25,30/08/25,Sensor signal stability under review
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,12/08/25,15/09/25,Extended ageing tests continuing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,12/08/25,12/08/25,Control software meets ML3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,15/08/25,15/08/25,Panel alignment within tolerance
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,15/08/25,05/09/25,Sealing robustness testing ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,15/08/25,15/08/25,Interior lighting validated
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,19/08/25,10/09/25,Seat endurance validation ongoing
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,19/08/25,19/08/25,Infotainment ML3 achieved
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,19/08/25,19/08/25,Lighting functionality validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,22/08/25,10/09/25,Display latency optimisation ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,22/08/25,20/09/25,Noise reduction actions pending
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,22/08/25,22/08/25,Sensor accuracy confirmed
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,26/08/25,26/08/25,Charging interface validated
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,26/08/25,15/09/25,Update robustness testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,26/08/25,26/08/25,Electrical safety confirmed
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Electrical Safety,At Risk,At Risk,30/08/25,20/09/25,Additional compliance review required
+PRG_ORION,TX59,PLATFORM_AXIS,Infotainment,On Track,Achieved,30/08/25,30/08/25,Infotainment readiness confirmed
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Electrical,At Risk,At Risk,30/08/25,20/09/25,Electrical robustness checks ongoing
+PRG_TITAN,HF72,PLATFORM_DELTA,Software Controls,On Track,Achieved,30/08/25,30/08/25,Software controls validated
+PRG_AURORA,TL84,PLATFORM_PULSE,Electrical Safety,At Risk,At Risk,30/08/25,20/09/25,Safety compliance verification ongoing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Infotainment,On Track,Achieved,30/08/25,30/08/25,Infotainment feature stable
+PRG_ECHO,DL71,PLATFORM_SIERRA,Software Controls,At Risk,At Risk,30/08/25,20/09/25,Control software validation ongoing
+PRG_LYNX,RE89,PLATFORM_SAHARA,Electrical Safety,On Track,Achieved,30/08/25,30/08/25,Electrical safety validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Software Controls,At Risk,At Risk,30/08/25,20/09/25,Software robustness testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Infotainment,On Track,Achieved,30/08/25,30/08/25,Infotainment ML3 readiness achieved
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Software Controls,At Risk,At Risk,05/09/25,25/09/25,Control state transitions under validation
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Infotainment,On Track,Achieved,05/09/25,05/09/25,Infotainment performance stable
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Electrical Safety,At Risk,Delayed,05/09/25,30/09/25,Additional compliance evidence required
+PRG_ORION,TX59,PLATFORM_AXIS,Braking,On Track,Achieved,08/09/25,08/09/25,Braking feature meets ML3 criteria
+PRG_ORION,CB26,PLATFORM_AXIS,HVAC,At Risk,At Risk,08/09/25,30/09/25,Thermal balance optimisation ongoing
+PRG_ORION,WD91,PLATFORM_AXIS,Electrical,At Risk,At Risk,08/09/25,05/10/25,Electrical robustness testing continuing
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,12/09/25,15/10/25,Extended battery validation in progress
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Software Controls,On Track,Achieved,12/09/25,12/09/25,Control logic validated at ML3
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical Safety,At Risk,At Risk,12/09/25,05/10/25,Safety compliance checks ongoing
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,15/09/25,05/10/25,Ride and handling tuning ongoing
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,15/09/25,20/10/25,Thermal mitigation actions progressing
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,15/09/25,15/09/25,Cooling performance validated
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,18/09/25,18/09/25,Interior trim quality confirmed
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,18/09/25,10/10/25,Latch durability testing ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,18/09/25,18/09/25,Climate control performance validated
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,22/09/25,10/10/25,Sensor signal stability under review
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,22/09/25,25/10/25,Extended ageing tests ongoing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,22/09/25,22/09/25,Control software meets ML3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,25/09/25,25/09/25,Panel alignment within tolerance
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,25/09/25,15/10/25,Sealing robustness validation ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,25/09/25,25/09/25,Interior lighting stable
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,29/09/25,20/10/25,Seat endurance testing in progress
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,29/09/25,29/09/25,Infotainment readiness confirmed
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,29/09/25,29/09/25,Lighting functionality validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,02/10/25,20/10/25,Display latency optimisation ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,02/10/25,30/10/25,Noise reduction actions pending
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,02/10/25,02/10/25,Sensor accuracy validated
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,06/10/25,06/10/25,Charging interface ML3 achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,06/10/25,25/10/25,Update stability testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,06/10/25,06/10/25,Electrical safety requirements met
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Electrical,At Risk,At Risk,10/10/25,30/10/25,Electrical robustness validation ongoing
+PRG_ORION,TX59,PLATFORM_AXIS,Infotainment,On Track,Achieved,10/10/25,10/10/25,Infotainment feature stable
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Electrical,At Risk,At Risk,10/10/25,30/10/25,Electrical checks in progress
+PRG_TITAN,HF72,PLATFORM_DELTA,Software Controls,On Track,Achieved,10/10/25,10/10/25,Software controls validated
+PRG_AURORA,TL84,PLATFORM_PULSE,Electrical Safety,At Risk,At Risk,10/10/25,30/10/25,Safety verification activities ongoing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Infotainment,On Track,Achieved,10/10/25,10/10/25,Infotainment feature validated
+PRG_ECHO,DL71,PLATFORM_SIERRA,Software Controls,At Risk,At Risk,10/10/25,30/10/25,Control software validation ongoing
+PRG_LYNX,RE89,PLATFORM_SAHARA,Electrical Safety,On Track,Achieved,10/10/25,10/10/25,Electrical safety validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Software Controls,At Risk,At Risk,10/10/25,30/10/25,Software robustness testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Infotainment,On Track,Achieved,10/10/25,10/10/25,Infotainment ML3 readiness achieved
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Infotainment,On Track,Achieved,15/10/25,15/10/25,Infotainment stability confirmed
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Electrical Safety,At Risk,At Risk,15/10/25,05/11/25,Safety compliance verification ongoing
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Steering,At Risk,Delayed,15/10/25,10/11/25,Steering calibration rework required
+PRG_ORION,TX59,PLATFORM_AXIS,Braking,On Track,Achieved,18/10/25,18/10/25,Braking performance validated
+PRG_ORION,CB26,PLATFORM_AXIS,HVAC,At Risk,At Risk,18/10/25,10/11/25,Thermal balance optimisation ongoing
+PRG_ORION,WD91,PLATFORM_AXIS,Software Controls,At Risk,At Risk,18/10/25,15/11/25,Control logic robustness testing
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,22/10/25,20/11/25,Extended battery validation ongoing
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Infotainment,On Track,Achieved,22/10/25,22/10/25,Infotainment feature meets ML3
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical,At Risk,At Risk,22/10/25,15/11/25,Electrical robustness testing continuing
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,25/10/25,15/11/25,Ride comfort tuning in progress
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,25/10/25,25/11/25,Thermal mitigation actions ongoing
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,25/10/25,25/10/25,Cooling system performance validated
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,28/10/25,28/10/25,Interior trim quality confirmed
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,28/10/25,20/11/25,Latch durability testing ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,28/10/25,28/10/25,Climate control performance stable
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,01/11/25,20/11/25,Sensor signal stability under review
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,01/11/25,05/12/25,Extended ageing tests continuing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,01/11/25,01/11/25,Control software ML3 confirmed
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,05/11/25,05/11/25,Panel alignment within tolerance
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,05/11/25,25/11/25,Sealing robustness testing ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,05/11/25,05/11/25,Interior lighting validated
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,08/11/25,30/11/25,Seat endurance testing in progress
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,08/11/25,08/11/25,Infotainment readiness confirmed
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,08/11/25,08/11/25,Lighting functionality validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,12/11/25,30/11/25,Display latency optimisation ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,12/11/25,05/12/25,Noise reduction actions pending
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,12/11/25,12/11/25,Sensor accuracy validated
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,15/11/25,15/11/25,Charging interface ML3 achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,15/11/25,05/12/25,Update stability testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,15/11/25,15/11/25,Electrical safety requirements met
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Electrical,At Risk,At Risk,18/11/25,05/12/25,Electrical robustness validation ongoing
+PRG_ORION,TX59,PLATFORM_AXIS,Infotainment,On Track,Achieved,18/11/25,18/11/25,Infotainment performance stable
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Electrical Safety,At Risk,At Risk,18/11/25,10/12/25,Compliance checks in progress
+PRG_TITAN,HF72,PLATFORM_DELTA,Software Controls,On Track,Achieved,18/11/25,18/11/25,Software controls validated
+PRG_AURORA,TL84,PLATFORM_PULSE,Electrical Safety,At Risk,At Risk,18/11/25,10/12/25,Safety verification activities ongoing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Infotainment,On Track,Achieved,18/11/25,18/11/25,Infotainment feature validated
+PRG_ECHO,DL71,PLATFORM_SIERRA,Software Controls,At Risk,At Risk,18/11/25,10/12/25,Control software validation ongoing
+PRG_LYNX,RE89,PLATFORM_SAHARA,Electrical Safety,On Track,Achieved,18/11/25,18/11/25,Electrical safety validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Software Controls,At Risk,At Risk,18/11/25,10/12/25,Software robustness testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Infotainment,On Track,Achieved,18/11/25,18/11/25,Infotainment ML3 readiness achieved
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Braking,On Track,Achieved,25/11/25,25/11/25,Braking feature validated at ML3
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Software Controls,At Risk,At Risk,25/11/25,15/12/25,Control sequencing stability under review
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Electrical Safety,At Risk,Delayed,25/11/25,20/12/25,Additional compliance evidence required
+PRG_ORION,TX59,PLATFORM_AXIS,Steering,On Track,Achieved,28/11/25,28/11/25,Steering behaviour meets ML3 criteria
+PRG_ORION,CB26,PLATFORM_AXIS,HVAC,At Risk,At Risk,28/11/25,20/12/25,Thermal tuning activities ongoing
+PRG_ORION,WD91,PLATFORM_AXIS,Electrical,At Risk,At Risk,28/11/25,25/12/25,Electrical robustness testing continuing
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Battery Systems,At Risk,Delayed,02/12/25,15/01/26,Extended battery validation ongoing
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Control Software,On Track,Achieved,02/12/25,02/12/25,Control software ML3 achieved
+PRG_PHOENIX,RS65,PLATFORM_VEGA,Electrical Safety,At Risk,At Risk,02/12/25,10/01/26,Compliance verification still in progress
+PRG_TITAN,VC41,PLATFORM_DELTA,Suspension,At Risk,At Risk,05/12/25,20/12/25,Ride comfort optimisation ongoing
+PRG_TITAN,AN09,PLATFORM_DELTA,Power Electronics,At Risk,Delayed,05/12/25,30/12/25,Thermal mitigation actions pending
+PRG_TITAN,HF72,PLATFORM_DELTA,Cooling,On Track,Achieved,05/12/25,05/12/25,Cooling system validated
+PRG_AURORA,KP58,PLATFORM_PULSE,Interior Trim,On Track,Achieved,08/12/25,08/12/25,Interior trim quality confirmed
+PRG_AURORA,YD36,PLATFORM_PULSE,Door Mechanism,At Risk,At Risk,08/12/25,05/01/26,Latch durability testing ongoing
+PRG_AURORA,TL84,PLATFORM_PULSE,Climate Controls,On Track,Achieved,08/12/25,08/12/25,Climate system performance stable
+PRG_NOVA,PX19,PLATFORM_ARCTIC,Sensors,At Risk,At Risk,12/12/25,05/01/26,Sensor noise reduction under review
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Battery Module,At Risk,Delayed,12/12/25,20/01/26,Extended ageing tests continuing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Control Software,On Track,Achieved,12/12/25,12/12/25,Control software meets ML3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Exterior Panels,On Track,Achieved,15/12/25,15/12/25,Panel alignment within tolerance
+PRG_ECHO,FV28,PLATFORM_SIERRA,Door Seals,At Risk,At Risk,15/12/25,05/01/26,Sealing robustness testing ongoing
+PRG_ECHO,GC93,PLATFORM_SIERRA,Interior Lighting,On Track,Achieved,15/12/25,15/12/25,Interior lighting validated
+PRG_LYNX,HM64,PLATFORM_SAHARA,Seating,At Risk,At Risk,18/12/25,10/01/26,Seat endurance testing in progress
+PRG_LYNX,QJ17,PLATFORM_SAHARA,Infotainment,On Track,Achieved,18/12/25,18/12/25,Infotainment ML3 readiness confirmed
+PRG_LYNX,RE89,PLATFORM_SAHARA,Lighting,On Track,Achieved,18/12/25,18/12/25,Lighting functionality validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Display Unit,At Risk,At Risk,22/12/25,10/01/26,Display latency optimisation ongoing
+PRG_ZEN,NK58,PLATFORM_POLAR,Cooling Fan,At Risk,Delayed,22/12/25,20/01/26,Noise reduction actions pending
+PRG_ZEN,YW04,PLATFORM_POLAR,Sensors,On Track,Achieved,22/12/25,22/12/25,Sensor accuracy validated
+PRG_SOLAR,EP66,PLATFORM_TERRA,Charging Interface,On Track,Achieved,29/12/25,29/12/25,Charging interface ML3 achieved
+PRG_SOLAR,BC91,PLATFORM_TERRA,Software Update,At Risk,At Risk,29/12/25,15/01/26,Update stability testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Electrical Safety,On Track,Achieved,29/12/25,29/12/25,Electrical safety requirements met
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Electrical,At Risk,At Risk,02/01/26,20/01/26,Electrical robustness validation ongoing
+PRG_ORION,TX59,PLATFORM_AXIS,Infotainment,On Track,Achieved,02/01/26,02/01/26,Infotainment performance stable
+PRG_PHOENIX,EP87,PLATFORM_VEGA,Electrical,At Risk,At Risk,02/01/26,25/01/26,Electrical checks still in progress
+PRG_TITAN,HF72,PLATFORM_DELTA,Software Controls,On Track,Achieved,02/01/26,02/01/26,Software controls validated
+PRG_AURORA,TL84,PLATFORM_PULSE,Electrical Safety,At Risk,At Risk,02/01/26,25/01/26,Safety verification activities ongoing
+PRG_NOVA,BW45,PLATFORM_ARCTIC,Infotainment,On Track,Achieved,02/01/26,02/01/26,Infotainment feature validated
+PRG_ECHO,DL71,PLATFORM_SIERRA,Software Controls,At Risk,At Risk,02/01/26,25/01/26,Control software validation ongoing
+PRG_LYNX,RE89,PLATFORM_SAHARA,Electrical Safety,On Track,Achieved,02/01/26,02/01/26,Electrical safety validated
+PRG_ZEN,SX33,PLATFORM_POLAR,Software Controls,At Risk,At Risk,02/01/26,25/01/26,Software robustness testing ongoing
+PRG_SOLAR,MK73,PLATFORM_TERRA,Infotainment,On Track,Achieved,02/01/26,02/01/26,Infotainment ML3 readiness achieved

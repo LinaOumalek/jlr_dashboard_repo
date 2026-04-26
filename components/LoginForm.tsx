@@ -1,55 +1,48 @@
-"use client";
 
 import React, { useState } from 'react';
 import { Eye, EyeOff, Lock, Mail, ChevronRight } from 'lucide-react';
-import RoleSelector from './RoleSelector';
-import { UserRole, LoginFormData, ValidationErrors } from '../lib/types';
 
 interface LoginFormProps {
-  onSuccess: (email: string, role: string) => void;
+  onSuccess: (email: string, role: string, name: string, programmes: string[]) => void;
 }
 
-export default function LoginForm({ onSuccess }: LoginFormProps) {
-  const [formData, setFormData] = useState<LoginFormData>({
-    email: '',
-    password: '',
-    role: ''
-  });
+const LoginForm: React.FC<LoginFormProps> = ({ onSuccess }) => {
+  const [email, setEmail] = useState('');
+  const [password, setPassword] = useState('');
   const [showPassword, setShowPassword] = useState(false);
-  const [errors, setErrors] = useState<ValidationErrors>({});
+  const [error, setError] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
-
-  const validate = (): boolean => {
-    const newErrors: ValidationErrors = {};
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if (!formData.email) {
-      newErrors.email = 'Email is required';
-    } else if (!emailRegex.test(formData.email)) {
-      newErrors.email = 'Please enter a valid corporate email';
-    }
-
-    if (!formData.password) {
-      newErrors.password = 'Password is required';
-    }
-
-    if (!formData.role) {
-      newErrors.role = 'Please select your role';
-    }
-
-    setErrors(newErrors);
-    return Object.keys(newErrors).length === 0;
-  };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (validate()) {
-      setIsSubmitting(true);
-      // Simulate API call and allow mock authentication
-      setTimeout(() => {
+    setError('');
+
+    if (!email || !password) {
+      setError('Email and password are required');
+      return;
+    }
+
+    setIsSubmitting(true);
+
+    try {
+      const res = await fetch('/api/auth/login', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email, password }),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        setError(data.error || 'Login failed');
         setIsSubmitting(false);
-        onSuccess(formData.email, formData.role);
-      }, 1200);
+        return;
+      }
+
+      onSuccess(data.email, data.role, data.name, data.programmes || []);
+    } catch (err) {
+      setError('Connection error — please try again');
+      setIsSubmitting(false);
     }
   };
 
@@ -63,13 +56,12 @@ export default function LoginForm({ onSuccess }: LoginFormProps) {
           </div>
           <input
             type="email"
-            value={formData.email}
-            onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-            className={`w-full bg-black/30 border px-11 py-4 text-sm text-white focus:outline-none transition-all duration-500 ${errors.email ? 'border-red-500/40 focus:border-red-500' : 'border-white/5 focus:border-[#c5a368]'}`}
-            placeholder="name@jaguarlandrover.com"
+            value={email}
+            onChange={(e) => setEmail(e.target.value)}
+            className="w-full bg-black/30 border border-white/5 focus:border-[#c5a368] px-11 py-4 text-sm text-white focus:outline-none transition-all duration-500"
+            placeholder="name@jlr.com"
           />
         </div>
-        {errors.email && <p className="text-[10px] text-red-400 mt-1 uppercase tracking-widest">{errors.email}</p>}
       </div>
 
       <div className="space-y-2">
@@ -80,19 +72,22 @@ export default function LoginForm({ onSuccess }: LoginFormProps) {
           </div>
           <input
             type={showPassword ? 'text' : 'password'}
-            value={formData.password}
-            onChange={(e) => setFormData({ ...formData, password: e.target.value })}
-            className={`w-full bg-black/30 border px-11 py-4 text-sm text-white focus:outline-none transition-all duration-500 ${errors.password ? 'border-red-500/40 focus:border-red-500' : 'border-white/5 focus:border-[#c5a368]'}`}
+            value={password}
+            onChange={(e) => setPassword(e.target.value)}
+            className="w-full bg-black/30 border border-white/5 focus:border-[#c5a368] px-11 py-4 text-sm text-white focus:outline-none transition-all duration-500"
             placeholder="••••••••"
           />
           <button type="button" onClick={() => setShowPassword(!showPassword)} className="absolute inset-y-0 right-0 pr-4 flex items-center text-white/20 hover:text-white transition-colors">
             {showPassword ? <EyeOff size={14} /> : <Eye size={14} />}
           </button>
         </div>
-        {errors.password && <p className="text-[10px] text-red-400 mt-1 uppercase tracking-widest">{errors.password}</p>}
       </div>
 
-      <RoleSelector selectedRole={formData.role} onChange={(role) => setFormData({ ...formData, role })} error={errors.role} />
+      {error && (
+        <div className="bg-red-500/10 border border-red-500/20 p-3">
+          <p className="text-[10px] text-red-400 uppercase tracking-widest">{error}</p>
+        </div>
+      )}
 
       <div className="pt-4 flex flex-col space-y-6">
         <button
@@ -109,3 +104,5 @@ export default function LoginForm({ onSuccess }: LoginFormProps) {
     </form>
   );
 };
+
+export default LoginForm;

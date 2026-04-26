@@ -1,21 +1,58 @@
 
-import React, { useState } from 'react';
-import { WaitingListData } from '../lib/types';
+import React, { useState, useEffect } from 'react';
+import { WaitingListData } from '@/lib/types';
 import { Users, TrendingUp, Target, Globe, ChevronDown, Calendar, Search, Filter, Hash, BarChart3, ArrowRight } from 'lucide-react';
 
-interface CustomerGoalsProps {
-  data: WaitingListData;
-}
-
-export const CustomerGoals: React.FC<CustomerGoalsProps> = ({ data }) => {
+export const CustomerGoals: React.FC = () => {
   const [selectedYear, setSelectedYear] = useState(2023);
   const [viewMode, setViewMode] = useState<'monthly' | 'weekly'>('monthly');
-  const [weekSearch, setWeekSearch] = useState('12'); // Default to Week 12 as per user example
+  const [weekSearch, setWeekSearch] = useState('12');
+  const [data, setData] = useState<WaitingListData | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    setLoading(true);
+    setError(null);
+    fetch(`/api/customer-goals?year=${selectedYear}`)
+      .then((res) => {
+        if (!res.ok) throw new Error('Failed to fetch');
+        return res.json();
+      })
+      .then((json) => {
+        setData(json);
+        setLoading(false);
+      })
+      .catch((err) => {
+        console.error('CustomerGoals error:', err);
+        setError('Failed to load data');
+        setLoading(false);
+      });
+  }, [selectedYear]);
 
   const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  
+
+  if (loading) {
+    return (
+      <div className="bg-[#111214] border border-white/5 p-8 h-[400px] flex items-center justify-center">
+        <div className="text-[10px] uppercase tracking-widest text-white/30 animate-pulse">Loading Customer Goals...</div>
+      </div>
+    );
+  }
+
+  if (error || !data) {
+    return (
+      <div className="bg-[#111214] border border-white/5 p-8 h-[400px] flex items-center justify-center">
+        <div className="text-[10px] uppercase tracking-widest text-white/30">{error || 'No data available'}</div>
+      </div>
+    );
+  }
+
   const currentTotal = data.regions.reduce((acc, reg) => acc + reg.total, 0);
   const progress = (currentTotal / data.totalTarget) * 100;
+
+  // Find the leading region
+  const leadRegion = data.regions.reduce((best, r) => r.total > best.total ? r : best, data.regions[0]);
 
   // Find data for the searched week and the prior week
   const searchedWeekData = data.weeklyStats.find(item => item.week.toString() === weekSearch);
@@ -98,7 +135,7 @@ export const CustomerGoals: React.FC<CustomerGoalsProps> = ({ data }) => {
             <div className="w-full h-[1px] bg-white/5 mt-6 overflow-hidden">
               <div 
                 className="h-full bg-green-500 transition-all duration-1000 ease-out shadow-[0_0_10px_rgba(34,197,94,0.3)]" 
-                style={{ width: `${progress}%` }}
+                style={{ width: `${Math.min(progress, 100)}%` }}
               ></div>
             </div>
           </div>
@@ -110,8 +147,8 @@ export const CustomerGoals: React.FC<CustomerGoalsProps> = ({ data }) => {
             <Globe size={18} className="text-[#c5a368]/60" />
           </div>
           <div className="flex flex-col">
-            <span className="text-4xl font-light text-white">ASIA</span>
-            <span className="text-[10px] text-[#c5a368] uppercase tracking-widest mt-4">18,535 Units Total</span>
+            <span className="text-4xl font-light text-white">{leadRegion?.region || '—'}</span>
+            <span className="text-[10px] text-[#c5a368] uppercase tracking-widest mt-4">{leadRegion?.total.toLocaleString() || '0'} Units Total</span>
           </div>
         </div>
       </div>
@@ -128,9 +165,9 @@ export const CustomerGoals: React.FC<CustomerGoalsProps> = ({ data }) => {
                   <h3 className="text-xs font-bold uppercase tracking-[0.3em] text-white/80">Stacked Regional Growth</h3>
                 </div>
                 <div className="flex items-center space-x-4">
-                  {data.regions.map(r => (
+                  {data.regions.map((r, idx) => (
                     <div key={r.region} className="flex items-center space-x-2">
-                      <div className="w-2 h-2 rounded-sm" style={{ backgroundColor: '#c5a368', opacity: 0.2 + (data.regions.indexOf(r) * 0.2) }}></div>
+                      <div className="w-2 h-2 rounded-sm" style={{ backgroundColor: '#c5a368', opacity: 0.2 + (idx * 0.2) }}></div>
                       <span className="text-[8px] uppercase tracking-widest text-white/40">{r.region}</span>
                     </div>
                   ))}

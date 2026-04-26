@@ -1,0 +1,216 @@
+Programme_ID,Vehicle_Code,Platform_Name,Programme_Phase,Assignee,Process_Owner,Component,Concern,Comment,Score
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Prototype,Sam Wilson,Quality,Body Panels,Panel alignment variation,Tolerance review in progress,4
+PRG_ORION,TX59,PLATFORM_AXIS,Prototype,Jordan Lee,Manufacturing,Wiring Harness,Routing interference observed,Design update proposed,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Temperature fluctuation,Software patch planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Casey Moore,Quality,Electrical Systems,Intermittent warning signal,Root cause analysis ongoing,4
+PRG_TITAN,HF72,PLATFORM_DELTA,Prototype,Jamie Taylor,Engineering,Suspension,Damping inconsistency,Component review scheduled,3
+PRG_AURORA,YD36,PLATFORM_PULSE,Prototype,Jordan Lee,Manufacturing,Assembly Fixtures,Repeatability concern,Fixture calibration planned,3
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Prototype,Pat Hughes,Quality,Sensors,Intermittent signal dropout,Hardware review initiated,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Torque consistency issue,Process update drafted,3
+PRG_LYNX,HM64,PLATFORM_SAHARA,Prototype,Sam Wilson,Quality,Seating,Comfort variation feedback,Ergonomic review scheduled,3
+PRG_ZEN,SX33,PLATFORM_POLAR,Prototype,Chris Adams,Quality,Display Unit,Flicker under low voltage,Hardware mitigation planned,4
+PRG_SOLAR,EP66,PLATFORM_TERRA,Prototype,Robin Scott,Quality,Charging Interface,Connector alignment concern,Fit check ongoing,3
+PRG_ATLAS,QX12,PLATFORM_NEXUS,Prototype,Alex Morgan,Quality,Infotainment,System response delay,Software optimisation in progress,4
+PRG_ATLAS,LR48,PLATFORM_NEXUS,Prototype,Jamie Taylor,Engineering,Braking System,Pedal feel variation,Additional testing scheduled,3
+PRG_ATLAS,MN73,PLATFORM_NEXUS,Prototype,Sam Wilson,Quality,Body Panels,Panel alignment inconsistency,Tolerance review ongoing,4
+PRG_ORION,TX59,PLATFORM_AXIS,Prototype,Jordan Lee,Manufacturing,Assembly Fixtures,Repeatability concern,Fixture recalibration planned,3
+PRG_ORION,CB26,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Surface finish variation,Supplier feedback reviewed,2
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Sam Wilson,Quality,HVAC,Temperature fluctuation,Software tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Pat Hughes,Quality,Electrical Systems,Intermittent fault warning,Validation testing ongoing,4
+PRG_TITAN,HF72,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Damping inconsistency,Component review scheduled,3
+PRG_AURORA,YD36,PLATFORM_PULSE,Prototype,Jordan Lee,Manufacturing,Assembly Tools,Tool alignment issue,Calibration scheduled,3
+PRG_AURORA,KS88,PLATFORM_PULSE,Prototype,Sam Wilson,Quality,Seating,Comfort feedback variance,Ergonomic review planned,2
+PRG_NOVA,ZR62,PLATFORM_ARCTIC,Prototype,Pat Hughes,Quality,Sensors,Signal dropout,Hardware review initiated,4
+PRG_NOVA,HJ70,PLATFORM_ARCTIC,Prototype,Jamie Taylor,Engineering,Control Software,Edge case failure,Issue logged for fix,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Torque variation,Process update drafted,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Lighting,Brightness mismatch,Specification clarification,2
+PRG_LYNX,HM64,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion firmness variation,Material review scheduled,3
+PRG_LYNX,JQ81,PLATFORM_SAHARA,Prototype,Jamie Taylor,Engineering,Suspension,Ride comfort feedback,Tuning ongoing,3
+PRG_ZEN,SX33,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Flicker under load,Hardware mitigation planned,4
+PRG_ZEN,PN42,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Calibration drift,Recalibration planned,3
+PRG_SOLAR,BC91,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Installation delay,Process improvement planned,2
+PRG_ATLAS,A102,PLATFORM_NEXUS,Prototype,Sam Wilson,Engineering,Steering,Feedback inconsistency,Control tuning in progress,3
+PRG_ATLAS,A105,PLATFORM_NEXUS,Prototype,Pat Hughes,Engineering,Braking System,Response delay,Validation testing ongoing,4
+PRG_ORION,O107,PLATFORM_AXIS,Prototype,Morgan Reed,Engineering,Wiring Harness,Connector stress,Routing update planned,4
+PRG_ORION,O110,PLATFORM_AXIS,Prototype,Sam Wilson,Manufacturing,Assembly Process,Cycle time variation,Process balancing planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Airflow imbalance,Ducting review ongoing,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,Display brightness shift,Hardware assessment underway,3
+PRG_TITAN,T117,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Ride height variation,Component tuning underway,3
+PRG_TITAN,T119,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Thermal hotspot,Design change proposed,4
+PRG_AURORA,A121,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Colour temperature mismatch,Supplier sample review,2
+PRG_AURORA,A124,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Line,Workstation congestion,Layout optimisation planned,3
+PRG_NOVA,N127,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal noise,Shielding review ongoing,4
+PRG_NOVA,N129,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Insulation margin,Test coverage expanded,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Installation sequence error,Work instruction update,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Material wear concern,Durability testing planned,3
+PRG_LYNX,L136,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion compression,Foam density review,3
+PRG_LYNX,L139,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture wear,Replacement scheduled,3
+PRG_ZEN,Z141,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Ghosting effect,Hardware validation planned,4
+PRG_ZEN,Z144,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Drift over time,Recalibration planned,3
+PRG_SOLAR,S146,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Rollback delay,Process streamlining planned,2
+PRG_ATLAS,A152,PLATFORM_NEXUS,Prototype,Jamie Taylor,Engineering,Braking System,Initial bite inconsistency,Test parameters updated,4
+PRG_ATLAS,A155,PLATFORM_NEXUS,Prototype,Pat Hughes,Quality,Lighting,Beam cutoff variation,Calibration activity planned,2
+PRG_ORION,O156,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Surface ripple observed,Material review scheduled,3
+PRG_ORION,O159,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,Return force imbalance,Control tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Cabin warm-up delay,Software update under review,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,Touch sensitivity variation,Hardware tuning planned,3
+PRG_TITAN,T167,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Damping curve mismatch,Component tuning in progress,3
+PRG_TITAN,T169,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Junction overheating,Design change proposed,4
+PRG_AURORA,A171,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Glare inconsistency,Optical review planned,2
+PRG_AURORA,A174,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool reach limitation,Tooling update planned,3
+PRG_NOVA,N177,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal latency,Firmware update planned,4
+PRG_NOVA,N179,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance margin concern,Test scope increased,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Sequence deviation,Work instruction update,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch quality variation,Supplier audit planned,3
+PRG_LYNX,L186,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion rebound delay,Foam spec review,3
+PRG_LYNX,L189,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture repeatability,Maintenance scheduled,3
+PRG_ZEN,Z191,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Contrast instability,Hardware validation planned,4
+PRG_ZEN,Z194,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Offset drift,Recalibration planned,3
+PRG_SOLAR,S196,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Installation retry required,Process refinement planned,2
+PRG_ATLAS,A201,PLATFORM_NEXUS,Prototype,Alex Morgan,Quality,Infotainment,Voice command delay,Speech model optimisation planned,3
+PRG_ATLAS,A204,PLATFORM_NEXUS,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture wear detected,Preventive maintenance planned,3
+PRG_ORION,O206,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Panel squeak noise,Material interface review,3
+PRG_ORION,O209,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,On-centre feel variation,Control parameter tuning,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Air distribution imbalance,Duct refinement planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,Boot-up time variation,Performance profiling ongoing,3
+PRG_TITAN,T217,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Ride harshness over bumps,Damper tuning planned,3
+PRG_TITAN,T219,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Inverter temperature spike,Thermal redesign proposed,4
+PRG_AURORA,A221,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient colour inconsistency,Software mapping review,2
+PRG_AURORA,A224,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool access limitation,Tool redesign planned,3
+PRG_NOVA,N227,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Intermittent signal loss,Shielding improvement planned,4
+PRG_NOVA,N229,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance deviation,Test repeat scheduled,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear impact,Replacement planned,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Colour tone mismatch,Supplier feedback requested,3
+PRG_LYNX,L236,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion set over time,Foam property review,3
+PRG_LYNX,L239,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Clamp repeatability,Maintenance cycle updated,3
+PRG_ZEN,Z241,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Pixel response lag,Hardware validation ongoing,4
+PRG_ZEN,Z244,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Calibration offset,Recalibration scheduled,3
+PRG_SOLAR,S246,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Update retry required,Process improvement planned,2
+PRG_ATLAS,A252,PLATFORM_NEXUS,Prototype,Jamie Taylor,Engineering,Braking System,Pedal travel noise,NVH check scheduled,3
+PRG_ATLAS,A255,PLATFORM_NEXUS,Prototype,Pat Hughes,Quality,Lighting,Indicator brightness variance,Calibration verification,2
+PRG_ORION,O256,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Rattle under vibration,Material interface review,3
+PRG_ORION,O259,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,Return force lag,Control tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Cabin cooling delay,Airflow tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,Screen freeze event,Software stability review,4
+PRG_TITAN,T267,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Bump response harshness,Damper tuning ongoing,3
+PRG_TITAN,T269,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Junction temperature rise,Thermal redesign review,4
+PRG_AURORA,A271,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient colour mismatch,Software mapping review,2
+PRG_AURORA,A274,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool reach constraint,Tool redesign under review,3
+PRG_NOVA,N277,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Noise susceptibility,Shielding update planned,4
+PRG_NOVA,N279,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance margin low,Test scope expanded,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear impact,Replacement planned,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch alignment issue,Supplier review planned,3
+PRG_LYNX,L286,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion fatigue,Foam spec update,3
+PRG_LYNX,L289,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Clamp repeatability,Maintenance scheduled,3
+PRG_ZEN,Z291,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Pixel response lag,Hardware validation planned,4
+PRG_ZEN,Z294,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Offset drift,Recalibration planned,3
+PRG_SOLAR,S296,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Update retry required,Process improvement,2
+PRG_ATLAS,A301,PLATFORM_NEXUS,Prototype,Alex Morgan,Quality,Infotainment,Map rendering delay,Performance profiling ongoing,3
+PRG_ATLAS,A304,PLATFORM_NEXUS,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture repeatability,Preventive maintenance planned,3
+PRG_ORION,O306,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Clip retention concern,Design tolerance review,3
+PRG_ORION,O309,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,Assist response lag,Control tuning ongoing,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Airflow noise,Duct optimisation planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,Boot sequence delay,Startup optimisation planned,3
+PRG_TITAN,T317,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Ride harshness feedback,Damper tuning planned,3
+PRG_TITAN,T319,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Thermal hotspot,Design mitigation planned,4
+PRG_AURORA,A321,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient colour mismatch,Software mapping review,2
+PRG_AURORA,A324,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool access limitation,Tool redesign planned,3
+PRG_NOVA,N327,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal interference,Shielding improvement planned,4
+PRG_NOVA,N329,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance deviation,Retest planned,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear impact,Replacement planned,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch alignment issue,Supplier review planned,3
+PRG_LYNX,L336,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion compression set,Foam spec update,3
+PRG_LYNX,L339,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture repeatability,Maintenance scheduled,3
+PRG_ZEN,Z341,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Pixel response delay,Hardware validation planned,4
+PRG_ZEN,Z344,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Calibration offset,Recalibration planned,3
+PRG_SOLAR,S346,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Update retry required,Process improvement,2
+PRG_ATLAS,A352,PLATFORM_NEXUS,Prototype,Jamie Taylor,Engineering,Braking System,Brake pedal vibration,NVH analysis ongoing,4
+PRG_ATLAS,A355,PLATFORM_NEXUS,Prototype,Pat Hughes,Quality,Lighting,Indicator response delay,Software check planned,2
+PRG_ORION,O356,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Trim clip looseness,Retention review planned,3
+PRG_ORION,O359,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,Assist ramp-up delay,Control tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Air outlet noise,Duct redesign planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,System reboot observed,Stability fix planned,4
+PRG_TITAN,T367,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Roll control inconsistency,Tuning activity ongoing,3
+PRG_TITAN,T369,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Inverter thermal drift,Cooling review planned,4
+PRG_AURORA,A371,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient brightness mismatch,Software mapping update,2
+PRG_AURORA,A374,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool interference,Tooling update planned,3
+PRG_NOVA,N377,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal latency,Firmware optimisation,4
+PRG_NOVA,N379,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance margin,Test repetition planned,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear effect,Replacement scheduled,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch offset,Supplier correction planned,3
+PRG_LYNX,L386,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion rebound delay,Foam property review,3
+PRG_LYNX,L389,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture clamp wear,Maintenance scheduled,3
+PRG_ZEN,Z391,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Response lag,Hardware validation planned,4
+PRG_ZEN,Z394,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Offset drift,Recalibration scheduled,3
+PRG_SOLAR,S396,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Update rollback delay,Process refinement,2
+PRG_ATLAS,A401,PLATFORM_NEXUS,Prototype,Alex Morgan,Quality,Infotainment,Navigation voice delay,Voice model tuning planned,3
+PRG_ATLAS,A404,PLATFORM_NEXUS,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture alignment drift,Preventive maintenance planned,3
+PRG_ORION,O406,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Panel rattle,Interface review planned,3
+PRG_ORION,O409,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,On-centre deadband,Control tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Cabin airflow imbalance,Duct tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,System lag after update,Performance profiling,3
+PRG_TITAN,T417,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Ride harshness feedback,Damper tuning ongoing,3
+PRG_TITAN,T419,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Thermal hotspot,Cooling redesign proposed,4
+PRG_AURORA,A421,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient flicker,Software mapping review,2
+PRG_AURORA,A424,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool reach issue,Tool redesign planned,3
+PRG_NOVA,N427,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal noise,Shielding update planned,4
+PRG_NOVA,N429,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance margin,Retest planned,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear impact,Replacement planned,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch alignment,Supplier review,3
+PRG_LYNX,L436,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion rebound delay,Foam spec review,3
+PRG_LYNX,L439,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture clamp wear,Maintenance scheduled,3
+PRG_ZEN,Z441,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Response lag,Hardware validation planned,4
+PRG_ZEN,Z444,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Offset drift,Recalibration planned,3
+PRG_SOLAR,S446,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Update retry required,Process improvement,2
+PRG_ATLAS,A451,PLATFORM_NEXUS,Prototype,Alex Morgan,Quality,Infotainment,Map zoom lag,Performance optimisation planned,3
+PRG_ATLAS,A454,PLATFORM_NEXUS,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture wear detected,Preventive maintenance planned,3
+PRG_ORION,O456,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Clip retention weakness,Design tolerance review,3
+PRG_ORION,O459,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,Assist response lag,Control tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Airflow imbalance,Duct optimisation planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,System restart observed,Stability fix planned,4
+PRG_TITAN,T467,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Ride harshness,Damper tuning ongoing,3
+PRG_TITAN,T469,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Inverter thermal spike,Cooling redesign proposed,4
+PRG_AURORA,A471,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient brightness mismatch,Software mapping update,2
+PRG_AURORA,A474,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool interference,Tooling update planned,3
+PRG_NOVA,N477,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal noise,Shielding improvement,4
+PRG_NOVA,N479,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance margin,Retest planned,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear impact,Replacement planned,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch alignment issue,Supplier review,3
+PRG_LYNX,L486,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion rebound delay,Foam spec review,3
+PRG_LYNX,L489,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture clamp wear,Maintenance scheduled,3
+PRG_ZEN,Z491,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Response lag,Hardware validation planned,4
+PRG_ZEN,Z494,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Offset drift,Recalibration planned,3
+PRG_SOLAR,S496,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Update retry required,Process improvement,2
+PRG_ATLAS,A502,PLATFORM_NEXUS,Prototype,Jamie Taylor,Engineering,Braking System,Pedal vibration at speed,NVH assessment scheduled,4
+PRG_ATLAS,A504,PLATFORM_NEXUS,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture wear trend,Maintenance window planned,3
+PRG_ORION,O506,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Clip noise under vibration,Material review planned,3
+PRG_ORION,O509,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,Assist ramp delay,Control tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Cabin cool-down delay,Airflow optimisation planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,Boot-up delay,Startup optimisation planned,3
+PRG_TITAN,T517,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Ride harshness over joints,Damper tuning planned,3
+PRG_TITAN,T519,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Inverter thermal rise,Cooling redesign proposed,4
+PRG_AURORA,A521,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient flicker,Software mapping update,2
+PRG_AURORA,A524,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool interference,Tooling update planned,3
+PRG_NOVA,N527,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal noise,Shielding improvement,4
+PRG_NOVA,N529,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance margin,Retest planned,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear impact,Replacement planned,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch alignment issue,Supplier review,3
+PRG_LYNX,L536,PLATFORM_SAHARA,Prototype,Morgan Reed,Engineering,Seating,Cushion rebound delay,Foam spec review,3
+PRG_LYNX,L539,PLATFORM_SAHARA,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture clamp wear,Maintenance scheduled,3
+PRG_ZEN,Z541,PLATFORM_POLAR,Prototype,Sam Wilson,Quality,Display Unit,Response lag,Hardware validation planned,4
+PRG_ZEN,Z544,PLATFORM_POLAR,Prototype,Taylor Brown,Quality,Sensors,Offset drift,Recalibration planned,3
+PRG_SOLAR,S546,PLATFORM_TERRA,Prototype,Sam Wilson,Quality,Software Update,Update retry required,Process improvement,2
+PRG_ATLAS,A551,PLATFORM_NEXUS,Prototype,Alex Morgan,Quality,Infotainment,Voice command misrecognition,Model retraining planned,3
+PRG_ATLAS,A554,PLATFORM_NEXUS,Prototype,Chris Adams,Manufacturing,Assembly Fixtures,Fixture alignment drift,Preventive maintenance planned,3
+PRG_ORION,O556,PLATFORM_AXIS,Prototype,Taylor Brown,Quality,Interior Trim,Clip disengagement,Retention design review,3
+PRG_ORION,O559,PLATFORM_AXIS,Prototype,Jamie Taylor,Quality,Steering,Centre feel variation,Control tuning planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Chris Adams,Quality,HVAC,Cabin airflow imbalance,Duct optimisation planned,3
+PRG_PHOENIX,JK34,PLATFORM_VEGA,Prototype,Alex Morgan,Quality,Infotainment,System lag after update,Performance profiling,3
+PRG_TITAN,T567,PLATFORM_DELTA,Prototype,Sam Wilson,Engineering,Suspension,Ride harshness feedback,Damper tuning planned,3
+PRG_TITAN,T569,PLATFORM_DELTA,Prototype,Pat Hughes,Engineering,Power Electronics,Inverter temperature rise,Cooling redesign proposed,4
+PRG_AURORA,A571,PLATFORM_PULSE,Prototype,Taylor Brown,Quality,Interior Lighting,Ambient flicker,Software mapping update,2
+PRG_AURORA,A574,PLATFORM_PULSE,Prototype,Chris Adams,Manufacturing,Assembly Tools,Tool interference,Tooling update planned,3
+PRG_NOVA,N577,PLATFORM_ARCTIC,Prototype,Casey Moore,Quality,Sensors,Signal noise,Shielding improvement planned,4
+PRG_NOVA,N579,PLATFORM_ARCTIC,Prototype,Alex Morgan,Quality,Electrical Safety,Clearance margin,Retest planned,4
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Robin Scott,Manufacturing,Fasteners,Tool wear impact,Replacement planned,3
+PRG_ECHO,DL71,PLATFORM_SIERRA,Prototype,Taylor Brown,Quality,Interior Trim,Stitch alignment issue,Supplier review,3
